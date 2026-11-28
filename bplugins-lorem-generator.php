@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Lorem Ipsum Generator
+ * Plugin Name: ShortCut and Dummy Text Generator
  * Description: Use Emmet like abbreviations to quickly create dummy content in Gutenberg. supports custom lorem word counts and block replacement.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'RIFE_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'RIFE_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'RIFE_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'RIFE_DIR_PATH', plugin_dir_path( __FILE__ ) );
 

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "b-blocks/bplugins-lorem-generator",
   "version": "1.0.0",
-  "title": "Lorem Ipsum Generator",
+  "title": "Lorem Ipsum Shortcut",
   "category": "widgets",
   "description": "Use Emmet like abbreviations to quickly create dummy content in Gutenberg. supports custom lorem word counts and block replacement.",
   "keywords": [
